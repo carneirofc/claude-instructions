@@ -1,5 +1,10 @@
 # claude-instructions
 
+![Qt 6](https://img.shields.io/badge/Qt%206-41CD52?logo=qt&logoColor=white)
+![KDE Plasma](https://img.shields.io/badge/KDE%20Plasma-1D99F3?logo=kdeplasma&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
+
 Reference guides for future projects, written to be read by people and by coding agents.
 
 | Guide | Scope |
